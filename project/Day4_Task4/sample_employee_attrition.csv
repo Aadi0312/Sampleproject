@@ -1,0 +1,16 @@
+EmployeeID,Name,Age,Department,JobRole,City,MonthlyIncome,YearsAtCompany,YearsSinceLastPromotion,OverTime,JobSatisfaction,WorkLifeBalance,Attrition
+1001,Arun Kumar,29,Engineering,Software Engineer,Chennai,85000,3,1,No,4,3,No
+1002,Priya Nair,34,Sales,Sales Executive,Bengaluru,72000,5,3,Yes,2,2,Yes
+1003,Karthik Sundaram,26,Human Resources,HR Specialist,chennai,52000,2,1,No,3,4,No
+1004,Divya Krishnan,41,Engineering,Engineering Manager,Hyderabad,145000,8,2,Yes,4,3,No
+1005,Rahul Verma,24,Sales,Sales Representative,Mumbai,44000,1,1,Yes,2,1,Yes
+1006,Meera Iyer,31,Engineering,Data Engineer,Chennai,98000,4,2,No,4,4,No
+1007,Siddharth Rao,37,Sales,Account Manager,Pune,88000,6,4,Yes,2,2,Yes
+1008,Ananya Menon,28,Human Resources,Talent Partner,Bengaluru,61000,3,1,No,3,3,No
+1009,Vikramaditya Joshi,45,Engineering,Principal Architect,Delhi,175000,10,5,No,3,3,No
+1010,Neha Sharma,27,Sales,Sales Executive,Chennai,56000,2,2,Yes,1,2,Yes
+1011,Rohan Deshmukh,33,Engineering,DevOps Engineer,Pune,92000,4,1,Yes,3,3,No
+1012,Kavitha Rajan,36,Human Resources,HR Manager,Chennai,95000,7,3,No,4,4,No
+1013,Aditya Kulkarni,25,Engineering,Junior Data Analyst,Bengaluru,48000,1,1,No,3,3,No
+1014,Pooja Chatterjee,30,Sales,Sales Executive,Kolkata,64000,3,2,Yes,2,2,No
+1015,Harishankar Pillai,39,Engineering,Senior Data Engineer,Chennai,128000,6,2,No,4,3,No
