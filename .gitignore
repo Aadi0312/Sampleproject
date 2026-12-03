@@ -1,0 +1,2 @@
+.env
+#This prevents your API key from being uploaded to GitHub.

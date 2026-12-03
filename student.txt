@@ -1,0 +1,5 @@
+Welcome to python training
+ Appended text:Python file handling
+ I m Aaditya
+ I graduated at SJCE
+ I m 25yrs old
